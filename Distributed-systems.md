@@ -1,1 +1,7 @@
-Welcome to the distributed-systems wiki!
+
+## Resiliency
+   * Lightweight talk from Ines on the basics of resilience in distributed systems [Architectural Patterns of Resilient Distributed Systems by Ines Sombra](https://www.youtube.com/watch?v=ohvPnJYUW1E)
+
+
+## Books
+* [Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321)
